@@ -1,0 +1,10 @@
+* text=auto
+
+*.ttf binary
+*.png binary
+*.ico binary
+
+*.vcxproj text eol=crlf
+*.vcxproj.filters text eol=crlf
+*.slnx text eol=crlf
+*.rc text eol=crlf

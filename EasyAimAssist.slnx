@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Debug" />
+    <BuildType Name="Release" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="EasyAimAssist.vcxproj" Id="7c2a9e41-5b3d-4f86-a1e7-2d9b4c6f8e13" />
+  <Folder Name="/Tools/">
+    <Project Path="tools/UITestKit/FakeScriptHook.vcxproj" Id="a0f7d17c-1a44-4869-9f31-fe97e15af110" />
+    <Project Path="tools/UITestKit/UITestKit.vcxproj" Id="d0b2ef2e-a653-40e5-ada8-410de1c276c3">
+      <BuildDependency Project="EasyAimAssist.vcxproj" />
+      <BuildDependency Project="tools/UITestKit/FakeScriptHook.vcxproj" />
+    </Project>
+  </Folder>
+</Solution>

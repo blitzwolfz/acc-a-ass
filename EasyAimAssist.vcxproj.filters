@@ -1,0 +1,493 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="assets">
+      <UniqueIdentifier>{FA79E52D-856A-5463-8103-1AD0E9326CF0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="assets\Fonts">
+      <UniqueIdentifier>{DD3CDDD8-A086-5325-A02C-14E532ED403F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include">
+      <UniqueIdentifier>{6C7CEE9A-EE16-5750-987A-F8527D35FD77}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\fontawesome-src">
+      <UniqueIdentifier>{3CA8EC0D-FD9C-562E-B746-8B67287B7DA7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\imgui-src">
+      <UniqueIdentifier>{791AE2D7-1CCD-5898-91E2-4EB3309E12FE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\minhook-src">
+      <UniqueIdentifier>{FA5775AF-5E6E-5C4A-8E45-EDA14F6704A0}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\minhook-src\include">
+      <UniqueIdentifier>{30FBAC31-CCC9-5375-B344-613D7FD049DA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\minhook-src\src">
+      <UniqueIdentifier>{16D19E9A-A637-54DA-80E2-2DB7A4FECD80}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="include\minhook-src\src\hde">
+      <UniqueIdentifier>{A296817D-7072-5891-95E3-491E338B74E7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src">
+      <UniqueIdentifier>{68FDC0C7-8673-51B4-8F07-BF574B498716}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Functions">
+      <UniqueIdentifier>{D13AD51E-36D6-50D3-8784-BE451B778CEF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Functions\AimAssist">
+      <UniqueIdentifier>{9465F384-C69A-5CE5-9DBE-7C5BD86CE3A1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Functions\Hotkeys">
+      <UniqueIdentifier>{B8BE7B1E-4ACC-5B46-8257-E9AD83763C67}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Functions\InputIgnore">
+      <UniqueIdentifier>{3DC772AB-DBB2-5DC0-8FA4-58B0D73D33C7}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Game">
+      <UniqueIdentifier>{255E385A-03BB-53C7-AB7F-F79C3B14D763}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Hooks">
+      <UniqueIdentifier>{A84225E5-E309-5BB1-A4A6-799FA248920D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Hooks\Render">
+      <UniqueIdentifier>{46EEC68A-285D-59F1-9921-D54E32EF80AF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Invoker">
+      <UniqueIdentifier>{81ACE54A-6CE7-5198-BFAA-2732A9EB1E9F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Main">
+      <UniqueIdentifier>{DCACD8CC-243A-5F67-A3EE-03FBEBBA9634}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\ScriptHook">
+      <UniqueIdentifier>{F24B3C85-15D3-5D5E-9D94-E8C5E7FA424A}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI">
+      <UniqueIdentifier>{8C10CC34-F57C-536B-8064-B4ED1FA3E157}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Hud">
+      <UniqueIdentifier>{1F3BFB81-ECC9-5303-ADA4-390863B744F1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Navigation">
+      <UniqueIdentifier>{D2D531F9-33F6-598E-9CCF-7C3D3776A839}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Option">
+      <UniqueIdentifier>{ABD57902-BD48-519B-B653-D1C537692C0C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels">
+      <UniqueIdentifier>{BCDFBFC4-421C-5914-B8D2-8C1D7985DAB2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels\ControlGuide">
+      <UniqueIdentifier>{3374D668-45D3-508B-B41D-C272852B1E33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels\Footer">
+      <UniqueIdentifier>{58B70388-6719-5205-BCA6-E840ED406F6B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels\Header">
+      <UniqueIdentifier>{FCE24419-AECC-5E71-B929-6608914EF573}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels\Notification">
+      <UniqueIdentifier>{4D3FF0BB-3711-5C57-B5F3-75C163DE9B0D}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels\Resize">
+      <UniqueIdentifier>{56C93408-AEBC-5B35-81EC-6C7C3307581C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels\SubMenuBar">
+      <UniqueIdentifier>{9277F5D2-B8A4-5170-BEC3-9F12A52D94E2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Panels\Tip">
+      <UniqueIdentifier>{47B0D1C1-A0B8-5C6E-97A0-4E012173EF12}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Style">
+      <UniqueIdentifier>{3EE8E4D7-41D2-564C-B61A-C3998B5C9C20}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Widgets">
+      <UniqueIdentifier>{D48A6B62-6904-5EFF-9F9B-247DCE46AC32}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Widgets\Animation">
+      <UniqueIdentifier>{639DFE4C-DCB9-5E9E-B293-78CA639B4A2E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Widgets\EasyTrainer">
+      <UniqueIdentifier>{85E1A36E-528A-5645-9E78-1C8556FE8F76}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\UI\Widgets\InputGlyph">
+      <UniqueIdentifier>{1B8DBD8A-59A1-5C33-9270-CA523E3C7D4E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Utils">
+      <UniqueIdentifier>{1D52566C-F867-5C73-BD40-EED64632273B}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Utils\Keys">
+      <UniqueIdentifier>{C8840AFF-5E1D-5590-B97C-18A40ED3FF34}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Utils\Logger">
+      <UniqueIdentifier>{C3FF415C-1EE6-506F-970D-E409C4B4DEFE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Utils\Math">
+      <UniqueIdentifier>{46DFB9D0-B4CD-5045-A2B3-943B28246F11}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\Utils\Settings">
+      <UniqueIdentifier>{1FC29566-4DD8-5759-A031-E7E64917241E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\View">
+      <UniqueIdentifier>{EBEF2185-F09C-5FDB-8CFA-595ECD0D1C52}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\View\AimView">
+      <UniqueIdentifier>{2CCC7743-1BED-5984-9E3D-88BC7463118F}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\View\MainView">
+      <UniqueIdentifier>{26EEE536-9689-5E7C-AF19-155E387CBD47}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\View\SettingsView">
+      <UniqueIdentifier>{CFC20D5F-CF48-5202-A93B-3C7862EC45C6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Common.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Functions\AimAssist\AimAssist.cpp">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Functions\AimAssist\GameAssists.cpp">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Functions\AimAssist\HudState.cpp">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Functions\AimAssist\TargetFinder.cpp">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Functions\Hotkeys\Hotkeys.cpp">
+      <Filter>src\Functions\Hotkeys</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Functions\InputIgnore\InputIgnore.cpp">
+      <Filter>src\Functions\InputIgnore</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Hooks\Render\D3D12Hook.cpp">
+      <Filter>src\Hooks\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Hooks\Render\RenderDiagnostics.cpp">
+      <Filter>src\Hooks\Render</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Main\Main.cpp">
+      <Filter>src\Main</Filter>
+    </ClCompile>
+    <ClCompile Include="src\ScriptHook\ScriptHook.cpp">
+      <Filter>src\ScriptHook</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Hud\Hud.cpp">
+      <Filter>src\UI\Hud</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Initialization.cpp">
+      <Filter>src\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Navigation\Bindings.cpp">
+      <Filter>src\UI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Navigation\SubMenu.cpp">
+      <Filter>src\UI\Navigation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Option\Option.cpp">
+      <Filter>src\UI\Option</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\ControlGuide\ControlGuide.cpp">
+      <Filter>src\UI\Panels\ControlGuide</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\Footer\Footer.cpp">
+      <Filter>src\UI\Panels\Footer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\Header\Header.cpp">
+      <Filter>src\UI\Panels\Header</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\Notification\Notification.cpp">
+      <Filter>src\UI\Panels\Notification</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\Notification\NotificationStyle.cpp">
+      <Filter>src\UI\Panels\Notification</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\Resize\Resize.cpp">
+      <Filter>src\UI\Panels\Resize</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\SubMenuBar\SubMenuBar.cpp">
+      <Filter>src\UI\Panels\SubMenuBar</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Panels\Tip\Tip.cpp">
+      <Filter>src\UI\Panels\Tip</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Render.cpp">
+      <Filter>src\UI</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Style\Layout.cpp">
+      <Filter>src\UI\Style</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Style\Style.cpp">
+      <Filter>src\UI\Style</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Widgets\Animation\Animation.cpp">
+      <Filter>src\UI\Widgets\Animation</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Widgets\EasyTrainer\EtMenu.cpp">
+      <Filter>src\UI\Widgets\EasyTrainer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Widgets\EasyTrainer\EtStyle.cpp">
+      <Filter>src\UI\Widgets\EasyTrainer</Filter>
+    </ClCompile>
+    <ClCompile Include="src\UI\Widgets\InputGlyph\InputGlyph.cpp">
+      <Filter>src\UI\Widgets\InputGlyph</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Utils\Keys\Keys.cpp">
+      <Filter>src\Utils\Keys</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Utils\Logger\Logger.cpp">
+      <Filter>src\Utils\Logger</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Utils\Settings\Settings.cpp">
+      <Filter>src\Utils\Settings</Filter>
+    </ClCompile>
+    <ClCompile Include="src\View\AimView\AimView.cpp">
+      <Filter>src\View\AimView</Filter>
+    </ClCompile>
+    <ClCompile Include="src\View\MainView\MainView.cpp">
+      <Filter>src\View\MainView</Filter>
+    </ClCompile>
+    <ClCompile Include="src\View\SettingsView\SettingsView.cpp">
+      <Filter>src\View\SettingsView</Filter>
+    </ClCompile>
+    <ClCompile Include="include\imgui-src\imgui.cpp">
+      <Filter>include\imgui-src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\imgui-src\imgui_draw.cpp">
+      <Filter>include\imgui-src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\imgui-src\imgui_impl_dx12.cpp">
+      <Filter>include\imgui-src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\imgui-src\imgui_impl_win32.cpp">
+      <Filter>include\imgui-src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\imgui-src\imgui_tables.cpp">
+      <Filter>include\imgui-src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\imgui-src\imgui_widgets.cpp">
+      <Filter>include\imgui-src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\minhook-src\src\buffer.c">
+      <Filter>include\minhook-src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\minhook-src\src\hde\hde32.c">
+      <Filter>include\minhook-src\src\hde</Filter>
+    </ClCompile>
+    <ClCompile Include="include\minhook-src\src\hde\hde64.c">
+      <Filter>include\minhook-src\src\hde</Filter>
+    </ClCompile>
+    <ClCompile Include="include\minhook-src\src\hook.c">
+      <Filter>include\minhook-src\src</Filter>
+    </ClCompile>
+    <ClCompile Include="include\minhook-src\src\trampoline.c">
+      <Filter>include\minhook-src\src</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\fontawesome-src\IconsFontAwesome6.h">
+      <Filter>include\fontawesome-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imconfig.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imgui.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imgui_impl_dx12.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imgui_impl_win32.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imgui_internal.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imstb_rectpack.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imstb_textedit.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\imgui-src\imstb_truetype.h">
+      <Filter>include\imgui-src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\include\MinHook.h">
+      <Filter>include\minhook-src\include</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\src\buffer.h">
+      <Filter>include\minhook-src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\src\hde\hde32.h">
+      <Filter>include\minhook-src\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\src\hde\hde64.h">
+      <Filter>include\minhook-src\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\src\hde\pstdint.h">
+      <Filter>include\minhook-src\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\src\hde\table32.h">
+      <Filter>include\minhook-src\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\src\hde\table64.h">
+      <Filter>include\minhook-src\src\hde</Filter>
+    </ClInclude>
+    <ClInclude Include="include\minhook-src\src\trampoline.h">
+      <Filter>include\minhook-src\src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Common.hpp">
+      <Filter>src</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Functions\AimAssist\AimAssist.h">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Functions\AimAssist\GameAssists.h">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Functions\AimAssist\HudState.h">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Functions\AimAssist\TargetFinder.h">
+      <Filter>src\Functions\AimAssist</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Functions\Hotkeys\Hotkeys.h">
+      <Filter>src\Functions\Hotkeys</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Functions\InputIgnore\InputIgnore.h">
+      <Filter>src\Functions\InputIgnore</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Game\Controls.hpp">
+      <Filter>src\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Game\Joaat.hpp">
+      <Filter>src\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Game\Types.hpp">
+      <Filter>src\Game</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Hooks\Render\D3D12Hook.hpp">
+      <Filter>src\Hooks\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Hooks\Render\RenderDiagnostics.hpp">
+      <Filter>src\Hooks\Render</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Invoker\Invoker.hpp">
+      <Filter>src\Invoker</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Invoker\Natives.hpp">
+      <Filter>src\Invoker</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Module.hpp">
+      <Filter>src\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Main\Resource.h">
+      <Filter>src\Main</Filter>
+    </ClInclude>
+    <ClInclude Include="src\ScriptHook\ScriptHook.hpp">
+      <Filter>src\ScriptHook</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Hud\Hud.h">
+      <Filter>src\UI\Hud</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Initialization.h">
+      <Filter>src\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Navigation\Bindings.h">
+      <Filter>src\UI\Navigation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Navigation\SubMenu.h">
+      <Filter>src\UI\Navigation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Option\Option.h">
+      <Filter>src\UI\Option</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\ControlGuide\ControlGuide.h">
+      <Filter>src\UI\Panels\ControlGuide</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\Footer\Footer.h">
+      <Filter>src\UI\Panels\Footer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\Header\Header.h">
+      <Filter>src\UI\Panels\Header</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\Notification\Notification.h">
+      <Filter>src\UI\Panels\Notification</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\Notification\NotificationStyle.h">
+      <Filter>src\UI\Panels\Notification</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\Resize\Resize.h">
+      <Filter>src\UI\Panels\Resize</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\SubMenuBar\SubMenuBar.h">
+      <Filter>src\UI\Panels\SubMenuBar</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Panels\Tip\Tip.h">
+      <Filter>src\UI\Panels\Tip</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Render.h">
+      <Filter>src\UI</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Style\Layout.h">
+      <Filter>src\UI\Style</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Style\Style.h">
+      <Filter>src\UI\Style</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Widgets\Animation\Animation.h">
+      <Filter>src\UI\Widgets\Animation</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Widgets\EasyTrainer\EtMenu.h">
+      <Filter>src\UI\Widgets\EasyTrainer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Widgets\EasyTrainer\EtStyle.h">
+      <Filter>src\UI\Widgets\EasyTrainer</Filter>
+    </ClInclude>
+    <ClInclude Include="src\UI\Widgets\InputGlyph\InputGlyph.h">
+      <Filter>src\UI\Widgets\InputGlyph</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Utils\Keys\Keys.hpp">
+      <Filter>src\Utils\Keys</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Utils\Logger\Logger.hpp">
+      <Filter>src\Utils\Logger</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Utils\Math\Math.hpp">
+      <Filter>src\Utils\Math</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Utils\Settings\Settings.h">
+      <Filter>src\Utils\Settings</Filter>
+    </ClInclude>
+    <ClInclude Include="src\View\AimView\AimView.h">
+      <Filter>src\View\AimView</Filter>
+    </ClInclude>
+    <ClInclude Include="src\View\MainView\MainView.h">
+      <Filter>src\View\MainView</Filter>
+    </ClInclude>
+    <ClInclude Include="src\View\SettingsView\SettingsView.h">
+      <Filter>src\View\SettingsView</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="src\Main\Resources.rc">
+      <Filter>src\Main</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="assets\Fonts\fa-solid-900.ttf">
+      <Filter>assets\Fonts</Filter>
+    </None>
+    <None Include="assets\Fonts\FontAwesome-LICENSE.txt">
+      <Filter>assets\Fonts</Filter>
+    </None>
+    <None Include="assets\Fonts\FONTS-LICENSE.md">
+      <Filter>assets\Fonts</Filter>
+    </None>
+    <None Include="assets\Fonts\Roboto-Medium.ttf">
+      <Filter>assets\Fonts</Filter>
+    </None>
+  </ItemGroup>
+</Project>

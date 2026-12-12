@@ -1,0 +1,24 @@
+# Visual Studio
+.vs/
+*.user
+!EasyAimAssist.vcxproj.user
+*.suo
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Build output
+bin/
+obj/
+x64/
+
+# Runtime files written next to the .asi when testing in place
+*.log
+EasyAimAssist.ini
+
+# Smoke test output (tools/SmokeTest/run.ps1)
+tools/SmokeTest/run/
+
+# UI test kit: your own game screenshots stay local
+tools/UITestKit/backgrounds/*
+!tools/UITestKit/backgrounds/README.txt
