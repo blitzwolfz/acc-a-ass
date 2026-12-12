@@ -1,11 +1,25 @@
 name: build
-on: [push, workflow_dispatch]
+on:
+  push:
+    branches: [master]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: write   # lets the workflow create Releases
+
 jobs:
   build:
-    runs-on: windows-latest
+    runs-on: windows-2025-vs2026
     steps:
       - uses: actions/checkout@v4
       - uses: microsoft/setup-msbuild@v2
       - run: msbuild EasyAimAssist.vcxproj /p:Configuration=Release /p:Platform=x64
+
       - uses: actions/upload-artifact@v4
         with: { name: EasyAimAssist, path: bin/Release/EasyAimAssist.asi }
+
+      - name: Publish release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: gh release create "${{ github.ref_name }}" bin/Release/EasyAimAssist.asi --generate-notes
